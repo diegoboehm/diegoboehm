@@ -1,42 +1,28 @@
-# 👋 Hi, I’m Diego Boehm
+# Hi, I'm Diego Boehm
 
-📍 Sydney, AU  *(with full working rights)*
+Full stack developer in Sydney, Australia.
 
-💻 Software Developer focused on **JavaScript** and **TypeScript**
+I build and maintain web systems from requirements to deployment. I mostly work with TypeScript, React, Next.js, Node.js and NestJS, with PostgreSQL for data and GitHub Actions for CI. I also have years of Laravel experience.
 
-I build web products that solve problems, simplify processes, and enhance business outcomes.  
-On the frontend I use **Next.js**, on the backend **Node.js/NestJS**, with **PostgreSQL** for databases and **GitHub Actions** for automation.
+## Currently
+- Maintaining a city council's public portal, internal portal and React/TypeScript admin CMS
+- Moving older PHP and Laravel projects to full stack TypeScript
+- Building public demos for my portfolio
 
----
+## Tech stack
+- **Core:** TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Docker, Vitest, Playwright, GitHub Actions
+- **Also:** PHP/Laravel, MySQL, WooCommerce, WordPress plugins
 
-## 🚀 Currently
-- Migrating PHP and Laravel projects into full-stack JS/TS  
-- Improving and refining existing systems  
-- Building public demos to showcase in my portfolio  
+## Projects
+- **ControlaBiblio**: library management SaaS used by 4 school libraries, with 2,500+ users
+- **SmartSpender**: personal finance tracker with categories, reminders and savings goals
+- **RealEstate**: property and strata management SaaS covering websites, contracts, tenants, fines and financial control
 
----
+Most of these are private. I'm happy to walk through the code in a conversation.
 
-## 🛠️ Tech Stack
-- **Core:** TypeScript · Next.js · React · Node.js · NestJS · PostgreSQL · Docker · Vitest · GitHub Actions  
-- **Also active (less frequent):** PHP/Laravel, WooCommerce, WordPress plugin development/customisation, IT/software consulting  
+## How I work
+Simple, well-structured code, short documentation, and automation for repetitive tasks.
 
----
-
-## 📌 Highlighted Projects
-- **ControlaBiblio** – SaaS for library and bookstore management, with **3,800+ active premium users**  
-- **SmartSpender** – personal finance tracker with smart categories, reminders, and savings support  
-- **RealEstate** – SaaS for property & strata management, covering real estate websites, contracts, tenants, fines, and financial control  
-  > *(Projects are private, as they are fully functional SaaS products)*  
-
----
-
-## 📖 Principles
-Simple, well-structured code with concise documentation.  
-Focused on automating repetitive tasks and streamlining workflows.
-
----
-
-## 📫 Contact
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/diego-boehm/) 
-- ✉️ diego.boehm@gmail.com  
-- 🌐 Portfolio (in progress): [diegoboehm.com.au](http://diegoboehm.com.au)
+## Contact
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/diego-boehm/)
+- diego.boehm@gmail.com
